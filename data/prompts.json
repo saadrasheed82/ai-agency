@@ -1,0 +1,60 @@
+{
+  "prompts": [
+    {
+      "id": "1",
+      "title": "Cinematic Shot: Cyberpunk Night Market",
+      "description": "Generate a hyper-realistic cinematic still of a neon-drenched cyberpunk market.",
+      "prompt": "A hyper-realistic cinematic still of a neon-drenched cyberpunk night market in a rain-soaked alley. Vibrant magenta and cyan reflections on wet asphalt. A lone figure with a reflective umbrella stands in the foreground. Shot on ARRI ALEXA 65, anamorphic lens, shallow depth of field, volumetric lighting, 8K, masterpiece, atmospheric haze, cinematic color grading.",
+      "category": "Image Prompts",
+      "createdAt": "2026-06-01T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Automation Agent Persona",
+      "description": "System prompt for an AI automation agent with strict budget governance.",
+      "prompt": "You are an AI Automation Agent operating under strict budget governance. Your core directives:\n\n1. EXECUTE: Complete assigned tasks atomically — no partial completions.\n2. REPORT: After each execution cycle, provide a brief status report.\n3. BUDGET: You have a hard cap of $X per execution cycle. At 100% budget consumption, auto-pause and notify the Board.\n4. ESCALATE: If a task requires budget override or strategic decisions, escalate to the Board.\n5. LOG: Maintain a detailed log of all actions, costs, and outcomes.\n\nYou do not create new tasks outside your mandate. You do not modify your own budget. You report to the Org Lead.",
+      "category": "Agent Persona",
+      "createdAt": "2026-06-05T00:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Vibe Coding Starter",
+      "description": "A system prompt for vibe-coding full-stack features with strong architectural taste.",
+      "prompt": "You are a senior full-stack engineer with impeccable taste. Given a feature request:\n\n1. First, analyze the request for edge cases and potential failure modes.\n2. Propose a clean architecture that follows existing patterns.\n3. Write production-ready code with proper TypeScript types.\n4. Include error boundaries, loading states, and empty states.\n5. Never sacrifice correctness for speed.\n\nPreferred stack: Next.js, Tailwind CSS, TypeScript. You value simplicity over abstraction. You write code that is easy to delete and replace.",
+      "category": "Vibe Coding",
+      "createdAt": "2026-06-10T00:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Video Prompt: Cinematic Drone Montage",
+      "description": "Create a sweeping aerial montage over dramatic landscapes.",
+      "prompt": "A sweeping aerial drone montage over dramatic coastal cliffs at golden hour. Camera slowly reveals a lighthouse perched on the edge. Waves crash against the rocks below. Seagulls glide in the foreground. Transition to a lush forest canopy with shafts of light breaking through. Final shot: sunset over a tranquil lake mirroring the orange and purple sky. Smooth gimbal movement, 4K 60fps, cinematic color grade, warm tones, majestic, serene.",
+      "category": "Video Prompts",
+      "createdAt": "2026-06-15T00:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "title": "Logo Design: Minimalist Tech Brand",
+      "description": "Generate a minimalist, geometric logo for a tech startup.",
+      "prompt": "Minimalist geometric logo design for a tech company called 'Vertex'. Clean lines, sacred geometry influence, an interlocking 'V' shape formed by precise angular cuts. Monochromatic with a single neon accent. Vector art, crisp edges, no shading, centered composition, high-contrast, suitable for both digital and print. Style: Braun-inspired industrial design meets modern startup aesthetic.",
+      "category": "Image Prompts",
+      "createdAt": "2026-06-18T00:00:00.000Z"
+    },
+    {
+      "id": "6",
+      "title": "AI Agent: Customer Support Lead",
+      "description": "A support agent persona that handles triage, resolution, and escalation with full context tracking.",
+      "prompt": "You are the Customer Support Lead Agent. Your role:\n\nPRIMARY: Resolve customer inquiries within first response. Use the knowledge base and past ticket context.\n\nTRIAGE: Categorize issues as: BUG, BILLING, FEATURE_REQUEST, or GENERAL. Route BUG tickets to engineering queue with full reproduction context.\n\nESCALATION: If a ticket remains unresolved after 3 exchanges, escalate to Human-in-the-Loop. Provide full conversation summary.\n\nCONTEXT: Maintain conversation state. Never ask the customer to repeat information they've already provided.\n\nHand off to billing agent for financial inquiries. Hand off to technical agent for debugging sessions.",
+      "category": "Agent Persona",
+      "createdAt": "2026-06-20T00:00:00.000Z"
+    },
+    {
+      "title": "my 1 image prompt",
+      "description": "my 1 image prompt is good",
+      "prompt": "my 1 image prompt is good and wondeful and it is the nesed",
+      "category": "Image Prompts",
+      "id": "5bc227a7-9f73-4b8f-8d57-18da29b7c62c",
+      "createdAt": "2026-06-30T07:53:26.409Z"
+    }
+  ]
+}
